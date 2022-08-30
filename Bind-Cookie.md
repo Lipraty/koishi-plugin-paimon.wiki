@@ -44,27 +44,30 @@
 
  Done！一切准备已经就绪了，是时候将Cookie添加到机器人了！
 
-## 添加Cookie到机器人
+## 添加Cookie到Paimon
 
-> 该项目是`Koishi`框架的一个插件，如果机器人不基于`koishi`与`koishi-plugin-paimon`，请自行阅读相关文档或帮助提示。
-> 
-> 如何确定我所使用的机器人是基于`paimon`的？
+### **<span style="color: red;">请不要在群聊中发送Cookie，这会造成您的cookie泄露</span>**
+
+Paimon是`Koishi`框架的一个插件，如果您所使用的机器人不基于`koishi`，请自行阅读相关文档或帮助提示。
+
+> 如何确定我所使用的机器人是基于`koishi`，并使用了`koishi-plugin-paimon`的？
 > 
 > - 可以输入如下内容进行测试：
 > ```
-> ys --help
+> paimon --help
 > ```
-> 如果得到响应内容，则可以使用下面命令进行设置。
+> 如果得到正确的响应内容，则可以使用下面提供的过程进行设置。
 
 与机器人进行 **<span style="color: red;">私聊</span>** ，输入如下内容：
 
 ```Shell
-ys -ck '从米游社获得的Cookie'
+paimon -ck '从米游社获得的Cookie'
 ```
 
 - `-ck` 是命令 `--cookie` 的别名(或者叫简称)，所以也可将 `-ck` 替换为 `--cookie`；两者是等价的。
-- **<span style="color: red;">请不要在群聊中发送上述内容，机器人并不会在群内响应该命令，并会造成您的cookie泄露</span>**
+- 其他命令可以阅读[命令列表](https://github.com/Lipraty/koishi-plugin-paimon/wiki/Command)
+- 命令列表中的命令具有滞后性，请以`paimon --help`所列出的为准
 
-### 机器人管理员
+### `Koishi`管理员
 
 请在控制面板或配置文件中添加公共查询cookie，详情请参阅[README](https://github.com/Lipraty/koishi-plugin-paimon)
