@@ -1,0 +1,1 @@
+# koishi-plugin-paimon 文档
