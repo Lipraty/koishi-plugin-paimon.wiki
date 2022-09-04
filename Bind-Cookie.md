@@ -61,9 +61,10 @@ Paimon是`Koishi`框架的一个插件，如果您所使用的机器人不基于
 与机器人进行 **<span style="color: red;">私聊</span>** ，输入如下内容：
 
 ```Shell
-paimon -ck '从米游社获得的Cookie'
+paimon.bind -ck '从米游社获得的Cookie'
 ```
 
+- `paimon.bind <-option> [value]`只会在私聊环境下响应，请不要在群聊中发送该命令，这并不会得到回应并造成Cookie泄露
 - `-ck` 是命令 `--cookie` 的别名(或者叫简称)，所以也可将 `-ck` 替换为 `--cookie`；两者是等价的。
 - 其他命令可以阅读[命令列表](https://github.com/Lipraty/koishi-plugin-paimon/wiki/Command)
 - 命令列表中的命令具有滞后性，请以`paimon --help`所列出的为准
