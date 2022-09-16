@@ -2,21 +2,21 @@
 
 本篇文档托管于GitHub，在国内访问时可能会出现图片无法加载的情况，如果因此让您无法正确操作，您可以阅读其他相关文档。
 
-## 获取Cookie
-
 > <h3 style="color: red;">如果您不信任该机器人，请不要配置！</h3>
 > <h3 style="color: red;">如果您不信任该机器人，请不要配置！</h3>
 > <h3 style="color: red;">Cookie请不要泄露或交给人任何人！</h3>
 > <h3 style="color: red;">Cookie请不要泄露或交给人任何人！</h3>
 > <h3 style="color: red;">如果Cookie不慎泄露，请立即访问<a href="https://bbs.mihoyo.com/ys/">https://bbs.mihoyo.com/ys/</a>退出登录！</h3>
 
+## 获取Cookie
+
 访问 [米游社BBS](https://bbs.mihoyo.com/ys/) 后进行`登录`
 
-![login bbs](https://github.com/Lipraty/koishi-plugin-paimon/raw/main/docs/cookie/loginbbs.png)
+![login bbs](./cookie/loginbbs.png)
 
 `登录后`按下 <kbd>F12</kbd> 打开`开发者工具(Developer Tools)`,然后找到`控制台(Console)`
 
-![console](https://github.com/Lipraty/koishi-plugin-paimon/raw/main/docs/cookie/console.png)
+![console](./cookie/console.png)
 
 然后开始获得cookie，下列有两种方法：
 
@@ -25,7 +25,7 @@
 
 鼠标放在 ` > ` 处输入 `document.cookie`后，按下<kbd>Enter</kbd>（`回车键`）：
 
-![get cookie](https://github.com/Lipraty/koishi-plugin-paimon/raw/main/docs/cookie/cookie.png)
+![get cookie](./cookie/cookie.png)
 
 将`cookie`鼠标双击全选后按下<kbd>Ctrl</kbd>+<kbd>C</kbd>复制便可。
 
@@ -64,9 +64,9 @@ Paimon是`Koishi`框架的一个插件，如果您所使用的机器人不基于
 paimon.bind -ck '从米游社获得的Cookie'
 ```
 
-- `paimon.bind <-option> [value]`只会在私聊环境下响应，请不要在群聊中发送该命令，这并不会得到回应并造成Cookie泄露
-- `-ck` 是命令 `--cookie` 的别名(或者叫简称)，所以也可将 `-ck` 替换为 `--cookie`；两者是等价的。
-- 其他命令可以阅读[命令列表](https://github.com/Lipraty/koishi-plugin-paimon/wiki/Command)
+- `paimon.bind <option> [value]`只会在私聊环境下响应，请不要在群聊中发送该命令，这并不会得到回应并造成Cookie泄露
+- `-ck` 是命令`--cookie`的别名(或者叫简称)，因而可以将 `-ck` 替换为 `--cookie`，两者是等价的。
+- 其他命令可以阅读[Commands](https://github.com/Lipraty/koishi-plugin-paimon/wiki/Commands)
 - 命令列表中的命令具有滞后性，请以`paimon --help`所列出的为准
 
 ### `Koishi`管理员
