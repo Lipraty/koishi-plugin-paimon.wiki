@@ -2,11 +2,9 @@
 
 本篇文档托管于GitHub，在国内访问时可能会出现图片无法加载的情况，如果因此让您无法正确操作，您可以阅读其他相关文档。
 
-> <h3 style="color: red;">如果您不信任该机器人，请不要配置！</h3>
-> <h3 style="color: red;">如果您不信任该机器人，请不要配置！</h3>
-> <h3 style="color: red;">Cookie请不要泄露或交给人任何人！</h3>
-> <h3 style="color: red;">Cookie请不要泄露或交给人任何人！</h3>
-> <h3 style="color: red;">如果Cookie不慎泄露，请立即访问<a href="https://bbs.mihoyo.com/ys/">https://bbs.mihoyo.com/ys/</a>退出登录！</h3>
+> ![warning](./cookie/warning.svg)
+> 
+> 如果Cookie不慎泄露，请立即访问<a href="https://bbs.mihoyo.com/ys/">https://bbs.mihoyo.com/ys/</a>退出登录
 
 ## 获取Cookie
 
@@ -46,7 +44,7 @@
 
 ## 添加Cookie到Paimon
 
-### **<span style="color: red;">请不要在群聊中发送Cookie，这会造成您的cookie泄露</span>**
+![](./cookie/warningGroup.svg)
 
 Paimon是`Koishi`框架的一个插件，如果您所使用的机器人不基于`koishi`，请自行阅读相关文档或帮助提示。
 
